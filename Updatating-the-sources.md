@@ -21,3 +21,9 @@ $ git rebase origin/main
 $ git push origin main:main
 
 EDIT: DON'T USE -f WHEN PUSHING TO MAIN!
+
+When things goes bad: Reset the sources directory completely:
+
+$ rm -rf sources/*
+$ git checkout sources/.gitkeep
+$ ./source-state.sh restore
