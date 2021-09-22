@@ -1,1 +1,1 @@
-Welcome to the plugins wiki!
+A collection of stuff useful to Rasbats.
