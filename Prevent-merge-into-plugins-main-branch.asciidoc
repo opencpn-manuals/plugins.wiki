@@ -3,4 +3,4 @@ $ git config branch.main.mergeOptions "--ff-only"
 $ git config branch.main.rebase true
 
 This makes changes in your clone of opencpn-manuals/plugins. 
-If you delete the plugins directory and clone again you would need to repeat these steps. They are not propagated to *master*.
+If you delete the plugins directory and clone again you would need to repeat these steps. They are not propagated to *main*.
