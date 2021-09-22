@@ -1,0 +1,6 @@
+git clone https://github.com/ORG/REPO.wiki.git
+cd REPO.wiki
+rm Home.md
+git add .
+git commit -m "remove wiki homepage"
+git push
