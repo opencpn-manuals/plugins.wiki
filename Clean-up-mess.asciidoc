@@ -4,11 +4,11 @@ The thing is to revert to a clean state. Something like this
 
 First, make sure there are no checked in git sources. First, clear tthe sources dir: 
 
-rm -rf sources/*. 
+$rm -rf sources/*. 
 
 Now, check with git status If it complains that anything is deleted like Deleted: sources/foo, then remove it from the index: 
 
-git rm -rf sources/foo
+$git rm -rf sources/foo
 
 Now everything in sources is removed from git. Next step is to re-create .gitkeep and check it in:
 
