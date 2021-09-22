@@ -1,11 +1,11 @@
-git clone https://github.com/ORG/REPO.wiki.git
+git clone https://github.com/opencpn-manuals/plugins.wiki.git
 
-cd REPO.wiki
+cd plugins.wiki
 
-rm Home.md
+rm YourPage.md
 
 git add .
 
-git commit -m "remove wiki homepage"
+git commit -m "remove wiki page"
 
 git push
